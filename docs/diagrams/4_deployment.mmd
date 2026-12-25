@@ -1,0 +1,10 @@
+flowchart TB
+  Phone[Phone or PC browser] -- HTTPS --> Proxy
+  subgraph KZ[Cloud server in Kazakhstan]
+    Proxy[Reverse proxy, TLS] --> App[Backend app]
+    App --> DB[(PostgreSQL)]
+    Job[Scheduled job: reminders] --> DB
+  end
+  App -- HTTPS --> Ext[Payment and SMS gateways]
+  Job -- HTTPS --> Ext
+  DB --> Bk[Encrypted backup in Kazakhstan]

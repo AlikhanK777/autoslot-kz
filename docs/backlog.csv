@@ -1,0 +1,13 @@
+Order,Item,Requirements,SP,Sprint,Owner
+1,Booking core with no double booking,"FR-04, 05, 06, 16; NFR-04",8,S1,Alikhan
+2,"Screens: center, service, car, time","FR-02, 03, 04, 16",8,S2,Azamat
+3,API and database for the core scenario,FR-02 to 06,8,S2,Alikhan
+4,Admin day schedule and walk-in,FR-14,5,S3,Azamat
+5,SMS code login and confirmation,"FR-01, 08",5,S3,Azamat
+6,Prepayment (sandbox) and paid at center,"FR-07, 18",8,S3,Alikhan
+7,Cancel and refund,"FR-10, 17",5,S3,Alikhan
+8,"Block time, arrived mark","FR-13, 20",5,S4,Azamat
+9,Technician schedule,"FR-11, 12",3,S4,Azamat
+10,Security and hosting in Kazakhstan,"NFR-05, 08",5,S4,Alikhan
+11,"Reminder, report, settings","FR-09, 15, 19; NFR-07",8,S4,Both
+12,"Load, usability and uptime tests","NFR-01, 02, 03, 06",8,S5,Both

@@ -1,0 +1,21 @@
+erDiagram
+  CENTER ||--o{ BAY : has
+  BAY ||--o{ BOOKING : receives
+  CUSTOMER ||--o{ BOOKING : makes
+  SERVICE ||--o{ BOOKING : type_of
+  BOOKING ||--o{ SLOT_UNIT : occupies
+  BOOKING ||--o| PAYMENT : has
+  BOOKING {
+    uuid id
+    string car_class
+    int wheel_size
+    string plate
+    datetime starts_at
+    string status
+    datetime hold_until
+  }
+  SLOT_UNIT {
+    int bay_id PK
+    datetime unit_start PK
+    uuid booking_id FK
+  }

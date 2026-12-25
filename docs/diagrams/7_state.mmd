@@ -1,0 +1,10 @@
+stateDiagram-v2
+  [*] --> Held : time chosen
+  Held --> Confirmed : deposit paid or paid at center
+  Held --> Expired : 10 minutes passed
+  Held --> Cancelled : customer cancels
+  Confirmed --> Cancelled : cancel 2h or more before
+  Confirmed --> Arrived : car arrived
+  Confirmed --> NoShow : 30 min after start
+  Arrived --> Completed : job done
+  Cancelled --> Refunded : deposit returned

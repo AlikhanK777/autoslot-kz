@@ -1,0 +1,12 @@
+flowchart LR
+  C[Customer] --- U1([Book a time])
+  C --- U2([Cancel booking])
+  A[Administrator] --- U3([Add walk-in])
+  A --- U4([Block time])
+  A --- U5([Mark arrived])
+  T[Technician] --- U6([View schedule])
+  T --- U7([Complete job])
+  O[Owner] --- U8([View report])
+  O --- U9([Add center])
+  U1 -. includes .-> U10([Hold time])
+  U1 -. includes .-> U11([Pay deposit])

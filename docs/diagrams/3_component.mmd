@@ -1,0 +1,15 @@
+flowchart TB
+  W[Web app: customer screens] --> API
+  AD[Web app: staff screens] --> API
+  subgraph B[Backend - one application]
+    API[HTTP API] --> BK[Booking module]
+    API --> AU[Account module]
+    API --> RP[Report module]
+    BK --> PAY[Payment adapter]
+    BK --> N[Notification adapter]
+  end
+  BK --> DB[(PostgreSQL)]
+  AU --> DB
+  RP --> DB
+  PAY --> PG[Payment gateway]
+  N --> SMS[SMS gateway]

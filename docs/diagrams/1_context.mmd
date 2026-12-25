@@ -1,0 +1,8 @@
+flowchart LR
+  C[Customer] --> S((AutoSlot KZ))
+  T[Technician] --> S
+  A[Branch Administrator] --> S
+  O[Chain Owner] --> S
+  S --> P[Payment gateway]
+  S --> M[SMS gateway]
+  S --> G[Map service]

@@ -1,0 +1,20 @@
+sequenceDiagram
+  actor C as Customer
+  participant API
+  participant B as Booking module
+  participant DB
+  participant P as Payment gateway
+  C->>API: POST /bookings
+  API->>B: hold(bay, time, car)
+  B->>DB: insert booking and time units
+  alt time is free
+    DB-->>B: saved
+    B-->>C: 201 held for 10 minutes
+    C->>P: pay deposit
+    P-->>API: payment success
+    API->>B: confirm(id)
+    B->>DB: status = confirmed
+  else time is taken
+    DB-->>B: unique key error
+    B-->>C: 409 slot taken
+  end
