@@ -49,3 +49,7 @@ Later prompt (25.12.2026): remove the price source line from the site; free/busy
 
 - "@AutoSlotKZ_PA2_1.docx тәәк онда осы кезде дейінгі жасаған дүниеге ЕНДІ біздің баяғы вордты толықтыр" (report updated to match the prototype)
 - "айтпақшы сайт телефонмен кіргенге және ноутбукпен кіргендеде ыңғайлы және размері дұрыс болған болсын ок?" (phone layout, --lan mode)
+
+- "`docs/` папкасы ескірген ... давай давай" (repository documents updated to match the report)
+
+- "вот міне тексеріп жібер және не істеу қалды" (final check of the report and the repository)
